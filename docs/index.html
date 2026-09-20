@@ -257,8 +257,8 @@ body.jp .sketch-caption{font-family:'Noto Sans JP',sans-serif;font-size:12px}
 
 <!-- ─── DESKTOP ICONS ─── -->
 <div class="desktop-icons">
-<a class="desktop-icon" href="https://github.com/colonel1223/mr-stix-agent" target="_blank"><div class="icon-img">&#128193;</div><div class="icon-label">GitHub<br>Repository</div></a>
-<a class="desktop-icon" href="https://github.com/colonel1223/mr-stix-agent/archive/refs/heads/main.zip"><div class="icon-img">&#128190;</div><div class="icon-label">Download<br>.zip</div></a>
+<a class="desktop-icon" href="https://github.com/SpencerCottrell428/mr-stix-agent" target="_blank"><div class="icon-img">&#128193;</div><div class="icon-label">GitHub<br>Repository</div></a>
+<a class="desktop-icon" href="https://github.com/SpencerCottrell428/mr-stix-agent/archive/refs/heads/main.zip"><div class="icon-img">&#128190;</div><div class="icon-label">Download<br>.zip</div></a>
 <div class="desktop-icon" onclick="focusWin('main')"><div class="icon-img">&#128196;</div><div class="icon-label">README<br>.md</div></div>
 <div class="desktop-icon" onclick="focusWin('terminal')"><div class="icon-img">&#128421;</div><div class="icon-label">Terminal</div></div>
 <div class="desktop-icon" onclick="togglePlayground()"><div class="icon-img">&#9889;</div><div class="icon-label" data-en="Try Stix<br>Live" data-jp="Stixを<br>試す">Try Stix<br>Live</div></div>
@@ -289,12 +289,12 @@ body.jp .sketch-caption{font-family:'Noto Sans JP',sans-serif;font-size:12px}
 <tr><td><b data-en="Real-Time Streaming" data-jp="リアルタイム配信">Real-Time Streaming</b></td><td data-en="Every thought & tool call live over WebSocket" data-jp="すべての思考とツール呼出をWebSocketでライブ">Every thought &amp; tool call live over WebSocket</td></tr>
 <tr><td><b data-en="Enterprise Safety" data-jp="エンタープライズ安全">Enterprise Safety</b></td><td data-en="Sandbox, audit logging, destructive op confirmation" data-jp="サンドボックス、監査ログ、破壊操作確認">Sandbox, audit logging, destructive op confirmation</td></tr></table>
 <h2 data-en="&#128187; QUICK START" data-jp="&#128187; クイックスタート">&#128187; QUICK START</h2>
-<pre style="background:#1a1a2e;color:#00ff41;padding:12px;border:2px inset #888;font-family:'VT323',monospace;font-size:14px;line-height:1.6;margin:8px 0"><span style="color:#666">$ </span>git clone https://github.com/colonel1223/mr-stix-agent.git
+<pre style="background:#1a1a2e;color:#00ff41;padding:12px;border:2px inset #888;font-family:'VT323',monospace;font-size:14px;line-height:1.6;margin:8px 0"><span style="color:#666">$ </span>git clone https://github.com/SpencerCottrell428/mr-stix-agent.git
 <span style="color:#666">$ </span>cd mr-stix-agent && bash scripts/setup.sh
 <span style="color:#666">$ </span>cp .env.example .env && nano .env
 <span style="color:#666">$ </span>npm run stix   <span style="color:#666"># CLI</span>
 <span style="color:#666">$ </span>npm run dev    <span style="color:#666"># 3D UI</span></pre>
-<p style="text-align:center"><a href="https://github.com/colonel1223/mr-stix-agent" target="_blank"><b>&#9733; View on GitHub &#9733;</b></a></p>
+<p style="text-align:center"><a href="https://github.com/SpencerCottrell428/mr-stix-agent" target="_blank"><b>&#9733; View on GitHub &#9733;</b></a></p>
 </div>
 <div class="credit-bar"><div>&#169; 2026 <b>Spencer K Cottrell</b> aka <a href="https://colonel1223.net" target="_blank">Colonel1223</a></div><div class="updated">Updated: <span id="last-updated-bar">...</span></div></div>
 <div class="window-statusbar"><div class="statusbar-section" data-en="Ready" data-jp="準備完了">Ready</div><div class="statusbar-section" style="flex:0;white-space:nowrap">14 files | 2,220 lines</div></div>
@@ -457,7 +457,7 @@ function toggleLang(){
 
 // ─── TIMESTAMP ───
 function fetchTimestamp(){
-  fetch('https://api.github.com/repos/colonel1223/mr-stix-agent/commits/main',{cache:'no-store'})
+  fetch('https://api.github.com/repos/SpencerCottrell428/mr-stix-agent/commits/main',{cache:'no-store'})
     .then(function(r){return r.json()}).then(function(d){
       var dt=new Date(d.commit.committer.date),f;
       if(lang==='jp'){f=dt.getFullYear()+'年'+(dt.getMonth()+1)+'月'+dt.getDate()+'日'}
@@ -1261,7 +1261,7 @@ function toggleSketch(){
 
 // ─── DYNAMIC VERSION TAG ───
 // Fetches commit count from GitHub API to generate version number
-fetch('https://api.github.com/repos/colonel1223/mr-stix-agent/commits?per_page=1')
+fetch('https://api.github.com/repos/SpencerCottrell428/mr-stix-agent/commits?per_page=1')
   .then(function(r){
     // Get total commit count from Link header
     var link=r.headers.get('Link');
